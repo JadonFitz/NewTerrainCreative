@@ -1,6 +1,7 @@
 # Reel assets
 
-Everything the horizontal showcase on `sprint.html` and `grow.html` loads.
+Everything the horizontal showcase on `sprint.html`, `grow.html`, `founding.html`,
+`brand-builder.html` and `brand-builder-pro.html` loads.
 Each card needs three files:
 
 | File | What it is |
@@ -39,6 +40,14 @@ encode settings are the same as everything above.
 | `kids-need-space` | Kids Need Space (Empowered with Gina event) | `Kids Need Space.mp4` |
 | `ewg-tracy-mccubbin` | Empowered with Gina · Tracy McCubbin | `Tracy McCubbin Podcast Episode EWG.mp4` |
 | `aldertalk-summit-speech` | AlderTalk Summit | `Mike Alder Summit Speech with Captions.mp4` |
+
+Third batch, exported straight from the Wisteria ad rollout project in
+Resolve (no master kept in this folder; the exports live on the HQ drive).
+
+| NAME | Card | Source timeline |
+| --- | --- | --- |
+| `wisteria-why-wait` | Why Wait? (Wisteria at Warner Center) | `Wisteria_01_Dmitry_LightPostsOnCanoga_60_ROUGH_v03` |
+| `wisteria-almost-complete` | Almost Complete (Wisteria at Warner Center) | `Wisteria_05_Dmitry_LatestOpeningProgress_30_ROUGH_v01` |
 
 `aldertalk summit speech short before captioning.mp4` is the superseded
 uncaptioned export, kept only as a fallback. Every clip in the row now carries
