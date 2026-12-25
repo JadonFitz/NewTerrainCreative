@@ -48,6 +48,10 @@ Resolve (no master kept in this folder; the exports live on the HQ drive).
 | --- | --- | --- |
 | `wisteria-why-wait` | Why Wait? (Wisteria at Warner Center) | `Wisteria_01_Dmitry_LightPostsOnCanoga_60_ROUGH_v03` |
 | `wisteria-almost-complete` | Almost Complete (Wisteria at Warner Center) | `Wisteria_05_Dmitry_LatestOpeningProgress_30_ROUGH_v01` |
+| `wisteria-be-well` | Be Well (Wisteria at Warner Center) | `04 longform v1.mp4` in `12.17.26 ad rollout/cuts` on the HQ drive (approved on Timeliner) |
+
+The three Wisteria cards are kept apart in the row on every page, with at
+least three other cards between any two of them. Keep that when reordering.
 
 `aldertalk summit speech short before captioning.mp4` is the superseded
 uncaptioned export, kept only as a fallback. Every clip in the row now carries
