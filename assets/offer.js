@@ -40,7 +40,7 @@
     // ── Founding Three ────────────────────────────────────────────────
     founding: {
       slots: 3,
-      applicationsCloseAt: '2026-12-31T23:59:59-08:00',
+      applicationsCloseAt: '2027-01-31T23:59:59-08:00',
       // Month one: our service fee is waived. The client still funds media.
       monthOneServiceFee: 0,
       // What the waived month actually covers. Bounded on purpose: the
@@ -69,6 +69,14 @@
       // it for server-side quoting and scripts/check-offer.py fails if
       // the two ever disagree.
       /* ── application window ─────────────────────────────────────
+         REOPENED 29 Dec 2026, Jadon's call: applications close 31 Jan
+         2027, 11:59 PM Pacific (PST, so -08:00). A January round, set
+         before the 31 Dec 2026 close was reached, so the page never
+         showed "Applications closed" in between. Only the date moved;
+         price, slots and scope are unchanged. The Founding event in
+         iClosed has to stay switched on through January for the round
+         to take bookings; the site cannot do that.
+
          REOPENED 17 Nov 2026, Jadon's call: applications close 31 Dec
          2026, 11:59 PM Pacific (PST, so -08:00). Only the date moved;
          price, slots and scope are unchanged. The Founding event in
